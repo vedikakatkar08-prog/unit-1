@@ -1,0 +1,37 @@
+#include <stdio.h>
+
+int main() {
+    // Variable declarations for different data types
+    int integerVal;
+    float floatVal;
+    double doubleVal;
+    char charVal;
+    char stringVal[50];
+
+    // Taking Input from the user
+    printf("Enter an integer: ");
+    scanf("%d", &integerVal);
+
+    printf("Enter a float (decimal): ");
+    scanf("%f", &floatVal);
+
+    printf("Enter a double (large decimal): ");
+    scanf("%lf", &doubleVal);
+
+    // Note the space before %c to consume any leftover newline character
+    printf("Enter a single character: ");
+    scanf(" %c", &charVal);
+
+    printf("Enter a single word (string): ");
+    scanf("%s", stringVal); // '&' is not needed for character arrays (strings)
+
+    // Displaying Output
+    printf("\n--- Output ---\n");
+    printf("Integer value   : %d\n", integerVal);
+    printf("Float value     : %.2f\n", floatVal);   // .2f prints up to 2 decimal places
+    printf("Double value    : %.4lf\n", doubleVal); // .4lf prints up to 4 decimal places
+    printf("Character value : %c\n", charVal);
+    printf("String value    : %s\n", stringVal);
+
+    return 0;
+}
